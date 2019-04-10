@@ -14,3 +14,19 @@ Car Loan
 Car Care Membership
 Car Service Details
 
+UI
+
+1. Browser Landing Page - Login, Registration - Authentication with Facebook
+2. Registration Screen
+            Username
+            Password
+            Email
+            Phone
+3. Profile Screen
+            First Name
+            Last Name
+            Email
+            Phone
+            Zipcode
+
+
